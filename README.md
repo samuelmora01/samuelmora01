@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Samuel Mora Franco 👋
 
-<!--
-**samuelmora01/samuelmora01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador full stack y QA** en Medellín, Colombia. Tecnólogo en Análisis y Desarrollo de Software (SENA).
+Construyo aplicaciones web y móviles con TypeScript, React y Node.js, y me importa que funcionen bien: pruebas, accesibilidad y reporte de defectos con evidencia.
 
-Here are some ideas to get you started:
+## 🚀 Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [**Kairo**](https://github.com/samuelmora01/kairo) | Plugin de Claude Code que maneja tu LinkedIn: escribe, diseña, publica y aprende de tus resultados. Lo uso a diario en mi perfil. | Node.js (sin dependencias), GitHub Actions, API de LinkedIn |
+| [**ConSoft · Web**](https://github.com/samuelmora01/consoft-web) | Sistema de ventas, pedidos, inventario y agenda para una empresa de muebles de Medellín | Next.js, TypeScript, Express, MongoDB, JWT |
+| [**ConSoft · Móvil**](https://github.com/samuelmora01/consoft-movil) | Apps para el equipo y los clientes, con chat en tiempo real | React Native, Expo, Zustand, Socket.IO |
+| [**Icon Medellín (tunik)**](https://github.com/samuelmora01/tunik) | API REST para un negocio de estética automotriz | Node.js, Express, Sequelize, MySQL |
+| [**lit-design-system**](https://github.com/samuelmora01/lit-design-system) | Sistema de diseño con Web Components | Lit, TypeScript |
+
+## 🛠️ Con lo que trabajo
+
+**Lenguajes:** TypeScript · JavaScript · PHP
+**Frontend:** React · React Native · Next.js · Tailwind CSS · Twig · Storybook
+**Backend:** Node.js · Express · Drupal
+**Bases de datos:** PostgreSQL · MySQL · MongoDB
+**Calidad:** pruebas funcionales y de regresión · Selenium WebDriver · Vitest · accesibilidad web · testing visual
+**Herramientas:** Git · GitHub · Docker · DDEV · Postman · Claude Code · Scrum
+
+## 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/samuel-mora-franco-bb2427318) · [GitHub](https://github.com/samuelmora01)
