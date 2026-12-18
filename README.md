@@ -3,6 +3,14 @@
 **Desarrollador full stack y QA** en Medellín, Colombia. Tecnólogo en Análisis y Desarrollo de Software (SENA).
 Construyo aplicaciones web y móviles con TypeScript, React y Node.js, y me importa que funcionen bien: pruebas, accesibilidad y reporte de defectos con evidencia.
 
+## 💼 Experiencia
+
+**Desarrollador de software · EbFactory S.A.S.** · Medellín · 2026 – actualidad
+- Pruebas funcionales, de regresión y re-test sobre aplicaciones web en Drupal y TypeScript.
+- Reporte de defectos en GitHub con pasos para reproducir, evidencia y ambiente.
+- Validación de accesibilidad web y testing visual de componentes del sistema de diseño en Storybook.
+- Desarrollo de componentes, templates Twig y módulos personalizados, con Git y Docker/DDEV, en equipos Scrum.
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Stack |
