@@ -3,6 +3,8 @@
 **Desarrollador full stack y QA** en Medellín, Colombia. Tecnólogo en Análisis y Desarrollo de Software (SENA).
 Construyo aplicaciones web y móviles con TypeScript, React y Node.js, y me importa que funcionen bien: pruebas, accesibilidad y reporte de defectos con evidencia.
 
+🌐 **Portafolio:** [portafolio-kappa-eight-m6rq7np2ya.vercel.app](https://portafolio-kappa-eight-m6rq7np2ya.vercel.app)
+
 ## 💼 Experiencia
 
 **Desarrollador de software · EbFactory S.A.S.** · Medellín · 2026 – actualidad
@@ -32,4 +34,4 @@ Construyo aplicaciones web y móviles con TypeScript, React y Node.js, y me impo
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/samuel-mora-franco-bb2427318) · [GitHub](https://github.com/samuelmora01)
+[Portafolio](https://portafolio-kappa-eight-m6rq7np2ya.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samuel-mora-franco-bb2427318) · [GitHub](https://github.com/samuelmora01) · samuelmorafrancozl@gmail.com
